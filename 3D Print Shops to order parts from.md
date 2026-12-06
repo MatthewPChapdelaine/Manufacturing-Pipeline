@@ -24,7 +24,7 @@ If you do not need in-person pickup, uploading your STL or STEP files to an on-d
 
 | Service | Best For | Key Strength |
 | :---- | :---- | :---- |
-| Craftcloud (by All3DP) | Price comparison & PLA/PETG parts | Aggregates quotes from dozens of vetted US print farms so you can pick the lowest price or fastest shipping. |
+| [Craftcloud (by All3DP)](https://craftcloud3d.com/) | Price comparison & PLA/PETG parts | Aggregates quotes from dozens of vetted US print farms so you can pick the lowest price or fastest shipping. |
 | Xometry | Functional & industrial parts | Offers instant CAD quoting, tight tolerances, and engineering-grade materials (MJF Nylon, SLS, CNC, metal). |
 | Protolabs | Rapid turnaround | Fast domestic production (often 1–3 business days) with strict dimensional inspection. |
 | Treatstock | Small local/regional operators | Connects you directly with independent print-farm owners across New England for quick, low-cost runs. |
@@ -41,7 +41,7 @@ Here are direct links to online 3D printing order and instant-quote portals wher
 
 Price Comparison & Independent Print Farms
 
-    Craftcloud Upload Portal — Drag-and-drop upload (up to 500 MB) for STL, STEP, OBJ, 3MF, and ZIP files.
+    [Craftcloud Upload Portal](https://craftcloud3d.com/) — Drag-and-drop upload (up to 500 MB) for STL, STEP, OBJ, 3MF, and ZIP files.
 
      
 
@@ -81,4 +81,6 @@ Budget International Portals (Best for Low-Cost Resin, Nylon & Batch Runs)
 
     PCBWay 3D Printing Portal — Instant quoting for FDM, SLA, SLS, MJF, and metal printing, including optional post-processing like painting, polishing, and threaded inserts.
 
-      
+CAD File Production
+
+    [Meshy.ai](https://www.meshy.ai/) — AI-assisted 3D model generation with CAD and 3D file output options.
