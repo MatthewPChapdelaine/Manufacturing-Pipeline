@@ -1,0 +1,53 @@
+# Selection guide only. Confirm material availability and properties with the supplier.
+materials:
+  PLA:
+    consider_for:
+      - prototypes
+      - low-temperature indoor use
+    verify:
+      - operating temperature
+      - impact and creep requirements
+      - UV and moisture exposure
+  PETG:
+    consider_for:
+      - general-purpose functional parts
+      - improved toughness versus basic PLA
+    verify:
+      - chemical exposure
+      - temperature
+      - fit and dimensional stability
+  ABS:
+    consider_for:
+      - parts needing greater heat resistance than PLA
+    verify:
+      - enclosure and process controls
+      - warping risk
+      - ventilation and post-processing
+  ASA:
+    consider_for:
+      - outdoor exposure
+    verify:
+      - UV and weathering needs
+      - temperature
+      - supplier process capability
+  nylon:
+    consider_for:
+      - functional parts requiring toughness or wear resistance
+    verify:
+      - moisture conditioning
+      - dimensional change
+      - load, wear, and temperature requirements
+  resin:
+    consider_for:
+      - fine detail
+      - appearance-oriented prototypes
+    verify:
+      - resin grade
+      - brittleness and UV behavior
+      - post-cure and chemical compatibility
+
+selection_rule: >
+  Select material from the part's actual environment, load, temperature, fit,
+  safety, and service-life requirements. Request the exact material grade and
+  process from the supplier; generic material names are not sufficient for
+  critical applications.

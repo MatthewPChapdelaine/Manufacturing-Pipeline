@@ -1,0 +1,1 @@
+work_order_id,part_name,supplier_id,received_date,quantity_received,quantity_inspected,inspection_method,acceptance_criteria_ref,defects_or_variance,disposition,inspector,record_path

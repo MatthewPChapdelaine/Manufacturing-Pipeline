@@ -1,0 +1,50 @@
+processes:
+  FDM:
+    common_tradeoffs:
+      - economical for many prototypes and functional parts
+      - anisotropic strength and visible layer lines
+    quote_fields:
+      - material
+      - layer_height
+      - build_orientation
+      - wall_count
+      - infill
+      - support_removal
+  SLA:
+    common_tradeoffs:
+      - fine detail and smooth surfaces
+      - resin properties and post-cure affect performance
+    quote_fields:
+      - resin_grade
+      - orientation
+      - support_removal
+      - post_cure
+  SLS:
+    common_tradeoffs:
+      - powder-bed process suited to complex polymer parts
+      - surface finish and dimensions depend on process and geometry
+    quote_fields:
+      - material_grade
+      - orientation
+      - surface_finish
+  MJF:
+    common_tradeoffs:
+      - polymer powder-bed process often quoted for functional parts and batches
+      - confirm grade, finish, and dimensional capability
+    quote_fields:
+      - material_grade
+      - color
+      - surface_finish
+  CNC:
+    common_tradeoffs:
+      - subtractive process that may suit tighter dimensional requirements
+      - geometry, tooling access, and material affect cost
+    quote_fields:
+      - material_grade
+      - stock_size
+      - finish
+      - tolerance
+
+note: >
+  This is a comparison checklist, not a process capability guarantee. Have the
+  selected supplier confirm feasibility and quote assumptions for the exact part.

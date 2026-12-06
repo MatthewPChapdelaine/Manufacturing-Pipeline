@@ -1,0 +1,1 @@
+work_order_id,supplier_id,quote_id,process,material_grade,quantity,unit_price,currency,setup_cost,shipping,tax,total_price,quoted_lead_days,delivery_estimate,post_processing,tolerance_assumptions,inspection_included,quote_expiry,risks_or_exclusions,selected

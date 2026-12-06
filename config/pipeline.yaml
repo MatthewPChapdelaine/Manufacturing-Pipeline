@@ -1,0 +1,33 @@
+project:
+  name: Manufacturing Pipeline
+  work_order_prefix: MP
+  default_delivery:
+    city: Rumford
+    state: Maine
+    country: United States
+
+lifecycle:
+  - intake
+  - engineering-review
+  - quoting
+  - approval
+  - production
+  - incoming-inspection
+  - shipped
+  - closed
+
+order_controls:
+  require_engineering_review_before_quote: true
+  require_approved_quote_before_purchase: true
+  require_acceptance_criteria_before_purchase: true
+  require_inspection_disposition_before_closeout: true
+
+file_management:
+  preserve_original_cad: true
+  keep_released_files_read_only: true
+  allowed_exchange_formats:
+    - STEP
+    - STL
+    - 3MF
+    - OBJ
+  confirm_supplier_formats_before_upload: true
